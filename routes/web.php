@@ -1,14 +1,14 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CommentController;
+use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
 });
 
 // Route::get('/test', function () {
-//     // return view('welcome');
+//    // return view('welcome');
 
 // });
 
@@ -17,11 +17,11 @@ Route::get('/', function () {
 //     $name = "Renārs";
 //     echo $name;
 // });
-Route::get('/test', function (){
-    return view('test', ['variable' => "my variable text value"]);
+Route::get('/test', function () {
+    return view('test', ['variable' => 'my variable text value']);
 });
 
-
 Route::get('/comments', [CommentController::class, 'index']);
+// Route::get('/comments', [$comments => 'comments']);
 Route::get('/comments/create', [CommentController::class, 'create']);
-Route::post('/comments', [CommentController::class, 'store']);
+// Route::post('/comments', [CommentController::class, 'store']);
